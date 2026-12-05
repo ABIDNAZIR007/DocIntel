@@ -1,0 +1,435 @@
+{
+  "digital_1.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-0001",
+        "invoice_date": "2026-11-02",
+        "supplier_name": "Blue Harbor",
+        "customer_name": "Northwind Services",
+        "subtotal": "78",
+        "tax": "7.8",
+        "total": "85.8",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting",
+            "quantity": "3",
+            "unit_price": "26",
+            "amount": "78"
+          }
+        ]
+      }
+    ],
+    "kind": "digital_pdf",
+    "expected_status": "completed"
+  },
+  "digital_2.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-0002",
+        "invoice_date": "2026-11-03",
+        "supplier_name": "Cedar Supply",
+        "customer_name": "Northwind Services",
+        "subtotal": "108",
+        "tax": "10.8",
+        "total": "118.8",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Shipping",
+            "quantity": "4",
+            "unit_price": "27",
+            "amount": "108"
+          }
+        ]
+      }
+    ],
+    "kind": "digital_pdf",
+    "expected_status": "completed"
+  },
+  "digital_3.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-0003",
+        "invoice_date": "2026-11-04",
+        "supplier_name": "Aster Systems",
+        "customer_name": "Northwind Services",
+        "subtotal": "140",
+        "tax": "14",
+        "total": "154",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop",
+            "quantity": "5",
+            "unit_price": "28",
+            "amount": "140"
+          }
+        ]
+      }
+    ],
+    "kind": "digital_pdf",
+    "expected_status": "completed"
+  },
+  "digital_4.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-0004",
+        "invoice_date": "2026-11-05",
+        "supplier_name": "Blue Harbor",
+        "customer_name": "Northwind Services",
+        "subtotal": "58",
+        "tax": "5.8",
+        "total": "68.8",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting",
+            "quantity": "2",
+            "unit_price": "29",
+            "amount": "58"
+          }
+        ]
+      }
+    ],
+    "kind": "digital_pdf",
+    "expected_status": "completed"
+  },
+  "multi_page.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-0005",
+        "invoice_date": "2026-11-06",
+        "supplier_name": "Cedar Supply",
+        "customer_name": "Northwind Services",
+        "subtotal": "90",
+        "tax": "9",
+        "total": "99",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Shipping",
+            "quantity": "3",
+            "unit_price": "30",
+            "amount": "90"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-0006",
+        "invoice_date": "2026-11-07",
+        "supplier_name": "Aster Systems",
+        "customer_name": "Northwind Services",
+        "subtotal": "124",
+        "tax": "12.4",
+        "total": "136.4",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop",
+            "quantity": "4",
+            "unit_price": "31",
+            "amount": "124"
+          }
+        ]
+      }
+    ],
+    "kind": "multipage_pdf",
+    "expected_status": "completed"
+  },
+  "ocr_7.png": {
+    "records": [
+      {
+        "invoice_number": "INV-0007",
+        "invoice_date": "2026-11-08",
+        "supplier_name": "Blue Harbor",
+        "customer_name": "Northwind Services",
+        "subtotal": "160",
+        "tax": "16",
+        "total": "176",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting",
+            "quantity": "5",
+            "unit_price": "32",
+            "amount": "160"
+          }
+        ]
+      }
+    ],
+    "kind": "png",
+    "expected_status": "completed"
+  },
+  "ocr_8.jpg": {
+    "records": [
+      {
+        "invoice_number": "INV-0008",
+        "invoice_date": "2026-11-09",
+        "supplier_name": "Cedar Supply",
+        "customer_name": "Northwind Services",
+        "subtotal": "66",
+        "tax": "6.6",
+        "total": "72.6",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Shipping",
+            "quantity": "2",
+            "unit_price": "33",
+            "amount": "66"
+          }
+        ]
+      }
+    ],
+    "kind": "jpg",
+    "expected_status": "completed"
+  },
+  "ocr_9.tiff": {
+    "records": [
+      {
+        "invoice_number": "INV-0009",
+        "invoice_date": "2026-11-10",
+        "supplier_name": "Aster Systems",
+        "customer_name": "Northwind Services",
+        "subtotal": "102",
+        "tax": "10.2",
+        "total": "112.2",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop",
+            "quantity": "3",
+            "unit_price": "34",
+            "amount": "102"
+          }
+        ]
+      }
+    ],
+    "kind": "tiff",
+    "expected_status": "completed"
+  },
+  "ocr_10.png": {
+    "records": [
+      {
+        "invoice_number": "INV-0010",
+        "invoice_date": "2026-11-11",
+        "supplier_name": "Blue Harbor",
+        "customer_name": null,
+        "subtotal": "140",
+        "tax": "14",
+        "total": "154",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting",
+            "quantity": "4",
+            "unit_price": "35",
+            "amount": "140"
+          }
+        ]
+      }
+    ],
+    "kind": "poor_image",
+    "expected_status": "completed"
+  },
+  "scanned.pdf": {
+    "records": [
+      {
+        "invoice_number": "INV-0011",
+        "invoice_date": "2026-11-12",
+        "supplier_name": "Cedar Supply",
+        "customer_name": "Northwind Services",
+        "subtotal": "180",
+        "tax": "18",
+        "total": "198",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Shipping",
+            "quantity": "5",
+            "unit_price": "36",
+            "amount": "180"
+          }
+        ]
+      }
+    ],
+    "kind": "scanned_pdf",
+    "expected_status": "completed"
+  },
+  "multi_frame.tiff": {
+    "records": [
+      {
+        "invoice_number": "INV-0012",
+        "invoice_date": "2026-11-13",
+        "supplier_name": "Aster Systems",
+        "customer_name": "Northwind Services",
+        "subtotal": "74",
+        "tax": "7.4",
+        "total": "81.4",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop",
+            "quantity": "2",
+            "unit_price": "37",
+            "amount": "74"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-0013",
+        "invoice_date": "2026-11-14",
+        "supplier_name": "Blue Harbor",
+        "customer_name": "Northwind Services",
+        "subtotal": "114",
+        "tax": "11.4",
+        "total": "125.4",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting",
+            "quantity": "3",
+            "unit_price": "38",
+            "amount": "114"
+          }
+        ]
+      }
+    ],
+    "kind": "multipage_tiff",
+    "expected_status": "completed"
+  },
+  "multi_sheet.xlsx": {
+    "records": [
+      {
+        "invoice_number": "INV-0014",
+        "invoice_date": "2026-11-15",
+        "supplier_name": "Cedar Supply",
+        "customer_name": "Northwind Services",
+        "subtotal": "156",
+        "tax": "15.6",
+        "total": "171.6",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Shipping",
+            "quantity": "4",
+            "unit_price": "39",
+            "amount": "156"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-0015",
+        "invoice_date": "2026-11-16",
+        "supplier_name": "Aster Systems",
+        "customer_name": "Northwind Services",
+        "subtotal": "200",
+        "tax": "20",
+        "total": "220",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop",
+            "quantity": "5",
+            "unit_price": "40",
+            "amount": "200"
+          }
+        ]
+      }
+    ],
+    "kind": "xlsx",
+    "expected_status": "completed"
+  },
+  "register.csv": {
+    "records": [
+      {
+        "invoice_number": "INV-0016",
+        "invoice_date": "2026-11-17",
+        "supplier_name": "Blue Harbor",
+        "customer_name": "Northwind Services",
+        "subtotal": "82",
+        "tax": "8.2",
+        "total": "90.2",
+        "currency": "USD",
+        "line_items": []
+      },
+      {
+        "invoice_number": "INV-0017",
+        "invoice_date": "2026-11-18",
+        "supplier_name": "Cedar Supply",
+        "customer_name": "Northwind Services",
+        "subtotal": "126",
+        "tax": "12.6",
+        "total": "138.6",
+        "currency": "USD",
+        "line_items": []
+      }
+    ],
+    "kind": "csv",
+    "expected_status": "completed"
+  },
+  "matching_copy.xlsx": {
+    "records": [
+      {
+        "invoice_number": "INV-0001",
+        "invoice_date": "2026-11-02",
+        "supplier_name": "Blue Harbor",
+        "customer_name": "Northwind Services",
+        "subtotal": "78",
+        "tax": "7.8",
+        "total": "85.8",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting",
+            "quantity": "3",
+            "unit_price": "26",
+            "amount": "78"
+          }
+        ]
+      }
+    ],
+    "kind": "xlsx",
+    "expected_status": "completed"
+  },
+  "broken.pdf": {
+    "records": [],
+    "kind": "corrupt",
+    "expected_status": "failed"
+  },
+  "broken.xlsx": {
+    "records": [],
+    "kind": "corrupt",
+    "expected_status": "failed"
+  },
+  "broken.png": {
+    "records": [],
+    "kind": "corrupt",
+    "expected_status": "failed"
+  },
+  "legacy.xls": {
+    "records": [
+      {
+        "invoice_number": "INV-0018",
+        "invoice_date": "2026-11-19",
+        "supplier_name": "Aster Systems",
+        "customer_name": "Northwind Services",
+        "subtotal": "172",
+        "tax": "17.2",
+        "total": "189.2",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop",
+            "quantity": "4",
+            "unit_price": "43",
+            "amount": "172"
+          }
+        ]
+      }
+    ],
+    "kind": "xls",
+    "expected_status": "completed"
+  }
+}

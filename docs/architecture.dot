@@ -1,0 +1,6 @@
+digraph Architecture {
+ graph [rankdir=LR,bgcolor="white",pad=0.3,nodesep=0.45,ranksep=0.65,fontname="Helvetica",label="DOCINTEL | SYSTEM ARCHITECTURE",labelloc=t,fontsize=20];
+ node [shape=box,style="rounded,filled",fontname="Helvetica",fontsize=11,color="#a4bbc9",fillcolor="#eef5f8",margin=".18,.14"];
+ edge [color="#647b89",fontname="Helvetica",fontsize=9];
+ UI [label="React dashboard\nUpload • Review • Search",fillcolor="#d9efed"]; API [label="FastAPI REST\nAuth • Limits • Corrections"]; FILE [label="Local file storage\nUUID + SHA-256"]; DB [label="SQLite WAL\nJobs • Invoices • Audit • FTS5",fillcolor="#d9efed"]; W [label="Background workers\nAtomic claim / retry"]; P [label="Format routing\nPyMuPDF • Tesseract\nOpenPyXL / xlrd • CSV"]; E [label="Invoice extraction\nRules + optional LLM"]; V [label="Decimal validation\nDuplicates • Review flags"]; S [label="Keyword & semantic search\nFTS5 • LSA cosine"]; UI->API [label="HTTP"]; API->FILE [label="upload"]; API->DB [label="queue / query"]; DB->W [label="claim"]; FILE->W [label="read"]; W->P->E->V->DB [label=""]; API->S; S->DB;
+}

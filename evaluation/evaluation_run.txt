@@ -1,0 +1,30 @@
+{
+  "dataset": "deterministic synthetic invoices + corrupt controls",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu_count": 5,
+    "llm": "disabled (no credential required)"
+  },
+  "documents": 17,
+  "valid_documents": 14,
+  "completed": 14,
+  "failed": 3,
+  "success_rate": 0.8235294117647058,
+  "failure_rate": 0.17647058823529413,
+  "valid_success_rate": 1.0,
+  "expected_status_accuracy": 1.0,
+  "correct_fields": 162,
+  "scored_fields": 162,
+  "extraction_accuracy": 1.0,
+  "mean_seconds": 0.3639411764705882,
+  "median_seconds": 0.232,
+  "large_pdf": {
+    "pages": 1000,
+    "records": 1000,
+    "status": "completed",
+    "seconds": 7.482,
+    "bytes": 692820
+  }
+}
+Errors: []

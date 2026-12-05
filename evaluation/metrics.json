@@ -1,0 +1,295 @@
+{
+  "dataset": "deterministic synthetic invoices + corrupt controls",
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "cpu_count": 16,
+    "llm": "disabled (no credential required)"
+  },
+  "documents": 18,
+  "valid_documents": 15,
+  "completed": 15,
+  "failed": 3,
+  "success_rate": 0.8333333333333334,
+  "failure_rate": 0.16666666666666666,
+  "valid_success_rate": 1.0,
+  "expected_status_accuracy": 1.0,
+  "correct_fields": 171,
+  "scored_fields": 171,
+  "extraction_accuracy": 1.0,
+  "mean_seconds": 0.2942777777777778,
+  "median_seconds": 0.27,
+  "per_field": {
+    "invoice_number": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "invoice_date": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "supplier_name": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "customer_name": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "subtotal": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "tax": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "total": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "currency": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    },
+    "line_items": {
+      "correct": 19,
+      "total": 19,
+      "accuracy": 1.0
+    }
+  },
+  "large_pdf": {
+    "pages": 1000,
+    "records": 1000,
+    "status": "completed",
+    "seconds": 14.97,
+    "bytes": 692820
+  },
+  "errors": [],
+  "per_document": [
+    {
+      "file": "digital_1.pdf",
+      "format": "digital_pdf",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.267,
+      "review_records": 0
+    },
+    {
+      "file": "digital_2.pdf",
+      "format": "digital_pdf",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.207,
+      "review_records": 0
+    },
+    {
+      "file": "digital_3.pdf",
+      "format": "digital_pdf",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.273,
+      "review_records": 0
+    },
+    {
+      "file": "digital_4.pdf",
+      "format": "digital_pdf",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.217,
+      "review_records": 1
+    },
+    {
+      "file": "multi_page.pdf",
+      "format": "multipage_pdf",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 2,
+      "actual_records": 2,
+      "correct_fields": 18,
+      "scored_fields": 18,
+      "seconds": 0.289,
+      "review_records": 0
+    },
+    {
+      "file": "ocr_7.png",
+      "format": "png",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.433,
+      "review_records": 0
+    },
+    {
+      "file": "ocr_8.jpg",
+      "format": "jpg",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.465,
+      "review_records": 0
+    },
+    {
+      "file": "ocr_9.tiff",
+      "format": "tiff",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.512,
+      "review_records": 0
+    },
+    {
+      "file": "ocr_10.png",
+      "format": "poor_image",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.431,
+      "review_records": 1
+    },
+    {
+      "file": "scanned.pdf",
+      "format": "scanned_pdf",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.479,
+      "review_records": 0
+    },
+    {
+      "file": "multi_frame.tiff",
+      "format": "multipage_tiff",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 2,
+      "actual_records": 2,
+      "correct_fields": 18,
+      "scored_fields": 18,
+      "seconds": 0.679,
+      "review_records": 0
+    },
+    {
+      "file": "multi_sheet.xlsx",
+      "format": "xlsx",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 2,
+      "actual_records": 2,
+      "correct_fields": 18,
+      "scored_fields": 18,
+      "seconds": 0.303,
+      "review_records": 0
+    },
+    {
+      "file": "register.csv",
+      "format": "csv",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 2,
+      "actual_records": 2,
+      "correct_fields": 18,
+      "scored_fields": 18,
+      "seconds": 0.148,
+      "review_records": 2
+    },
+    {
+      "file": "matching_copy.xlsx",
+      "format": "xlsx",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.117,
+      "review_records": 1
+    },
+    {
+      "file": "broken.pdf",
+      "format": "corrupt",
+      "expected_status": "failed",
+      "status": "failed",
+      "expected_records": 0,
+      "actual_records": 0,
+      "correct_fields": 0,
+      "scored_fields": 0,
+      "seconds": 0.161,
+      "review_records": 0
+    },
+    {
+      "file": "broken.xlsx",
+      "format": "corrupt",
+      "expected_status": "failed",
+      "status": "failed",
+      "expected_records": 0,
+      "actual_records": 0,
+      "correct_fields": 0,
+      "scored_fields": 0,
+      "seconds": 0.08,
+      "review_records": 0
+    },
+    {
+      "file": "broken.png",
+      "format": "corrupt",
+      "expected_status": "failed",
+      "status": "failed",
+      "expected_records": 0,
+      "actual_records": 0,
+      "correct_fields": 0,
+      "scored_fields": 0,
+      "seconds": 0.098,
+      "review_records": 0
+    },
+    {
+      "file": "legacy.xls",
+      "format": "xls",
+      "expected_status": "completed",
+      "status": "completed",
+      "expected_records": 1,
+      "actual_records": 1,
+      "correct_fields": 9,
+      "scored_fields": 9,
+      "seconds": 0.138,
+      "review_records": 0
+    }
+  ]
+}

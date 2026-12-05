@@ -1,0 +1,1 @@
+PASS: Chromium UI upload, extraction, review, correction, semantic search, PDF/Excel comparison, failed-job retry; no browser JavaScript errors. Requests routed via an exposed local function to the actual FastAPI app through TestClient.

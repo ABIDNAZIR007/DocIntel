@@ -1,0 +1,38 @@
+......F.s.......F.                                                       [100%]
+=================================== FAILURES ===================================
+______________ test_parsers[multi_sheet.xlsx-.xlsx-2-spreadsheet] ______________
+
+fixtures = (PosixPath('/tmp/pytest-of-root/pytest-0/fixtures0'), {'broken.pdf': {'expected_status': 'failed', 'kind': 'corrupt', ...'USD', 'customer_name': 'Northwind Services', 'invoice_date': '2026-11-02', 'invoice_number': 'INV-0001', ...}]}, ...})
+name = 'multi_sheet.xlsx', ext = '.xlsx', count = 2, method = 'spreadsheet'
+
+    @pytest.mark.parametrize('name,ext,count,method',[('digital_1.pdf','.pdf',1,'digital'),('multi_page.pdf','.pdf',2,'digital'),('scanned.pdf','.pdf',1,'ocr'),('ocr_7.png','.png',1,'ocr'),('ocr_8.jpg','.jpg',1,'ocr'),('multi_frame.tiff','.tiff',2,'ocr'),('multi_sheet.xlsx','.xlsx',2,'spreadsheet'),('register.csv','.csv',2,'spreadsheet')])
+    def test_parsers(fixtures,name,ext,count,method):
+>       p,_=fixtures;units=parse(p/name,ext);assert len(units)==count;assert all(u.method==method for u in units);assert all('Invoice' in u.text for u in units)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert 16 == 2
+E        +  where 16 = len([Unit(source='Invoice 1 row 2', text='Invoice Number: Invoice Date\nINV-0014: 2026-11-15', method='spreadsheet', confi...Unit(source='Invoice 1 row 7', text='Invoice Number: Tax\nINV-0014: 15.6', method='spreadsheet', confidence=None), ...])
+
+tests/test_system.py:28: AssertionError
+________________________________ test_api_flow _________________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_api_flow0')
+fixtures = (PosixPath('/tmp/pytest-of-root/pytest-0/fixtures0'), {'broken.pdf': {'expected_status': 'failed', 'kind': 'corrupt', ...'USD', 'customer_name': 'Northwind Services', 'invoice_date': '2026-11-02', 'invoice_number': 'INV-0001', ...}]}, ...})
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f4bd1897820>
+
+    def test_api_flow(tmp_path,fixtures,monkeypatch):
+        monkeypatch.delenv('DOCINTEL_API_KEY',raising=False);monkeypatch.delenv('LLM_API_KEY',raising=False);p,_=fixtures
+        with TestClient(create_app(tmp_path)) as c:
+            assert c.get('/api/health').json()['status']=='ok';assert c.get('/').status_code==200;assert c.get('/api/documents/missing').status_code==404
+            a=send(c,p/'digital_1.pdf');b=send(c,p/'matching_copy.xlsx');assert a['status']==b['status']=='completed'
+>           a=c.get('/api/documents/'+a['id']).json();r=a['records'][0];t=b['records'][0];assert any(i['code']=='duplicate_invoice' for i in r['issues']);assert c.get(f'/api/compare?left={r["id"]}&right={t["id"]}').json()['verified'];assert c.get('/api/search?q=INV-0001').json();assert c.get('/api/search?q=advisory&mode=semantic').json()
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           assert False
+E            +  where False = any(<generator object test_api_flow.<locals>.<genexpr> at 0x7f4bd19c01e0>)
+
+tests/test_system.py:54: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_system.py::test_parsers[multi_sheet.xlsx-.xlsx-2-spreadsheet] - AssertionError: assert 16 == 2
+ +  where 16 = len([Unit(source='Invoice 1 row 2', text='Invoice Number: Invoice Date\nINV-0014: 2026-11-15', method='spreadsheet', confi...Unit(source='Invoice 1 row 7', text='Invoice Number: Tax\nINV-0014: 15.6', method='spreadsheet', confidence=None), ...])
+FAILED tests/test_system.py::test_api_flow - assert False
+ +  where False = any(<generator object test_api_flow.<locals>.<genexpr> at 0x7f4bd19c01e0>)
+2 failed, 15 passed, 1 skipped in 18.68s
